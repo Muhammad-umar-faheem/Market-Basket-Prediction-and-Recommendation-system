@@ -1,0 +1,1001 @@
+Transaction_ID,Product,Season,Customer_Category
+1,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Onions']",Fall,Retiree
+2,"['Apple', 'Banana', 'Orange']",Winter,Homemaker
+3,"['Milk', 'Bread', 'Eggs', 'Butter']",Spring,Retiree
+4,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Summer,Senior Citizen
+5,"['Beef', 'Potatoes', 'Carrots']",Spring,Senior Citizen
+6,"['Chicken', 'Tomatoes', 'Onions']",Winter,Professional
+7,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels']",Summer,Professional
+8,"['Milk', 'Bread', 'Eggs', 'Butter']",Spring,Senior Citizen
+9,"['Coffee', 'Milk', 'Bread', 'Eggs']",Fall,Professional
+10,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Winter,Senior Citizen
+11,"['Coffee', 'Milk', 'Bread', 'Eggs']",Spring,Middle-Aged
+12,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Milk', 'Mayonnaise', 'Plant Fertilizer']",Fall,Retiree
+13,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Summer,Student
+14,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Winter,Professional
+15,"['Tea', 'Honey', 'Bread', 'Butter']",Summer,Senior Citizen
+16,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Shower Gel']",Winter,Student
+17,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Chicken']",Fall,Middle-Aged
+18,"['Chicken', 'Tomatoes', 'Onions']",Fall,Young Adult
+19,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Soda']",Summer,Young Adult
+20,"['Beef', 'Potatoes', 'Carrots']",Fall,Teenager
+21,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Summer,Homemaker
+22,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Cheese']",Winter,Professional
+23,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Salmon', 'Trash Bags']",Summer,Student
+24,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Mayonnaise']",Fall,Teenager
+25,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels']",Spring,Retiree
+26,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Apple', 'Eggs']",Spring,Retiree
+27,"['Chicken', 'Tomatoes', 'Onions']",Summer,Student
+28,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Mayonnaise', 'Dishware', 'Lawn Mower']",Winter,Retiree
+29,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Winter,Senior Citizen
+30,"['Rice', 'Chicken', 'Spinach']",Winter,Middle-Aged
+31,"['Tea', 'Honey', 'Bread', 'Butter']",Summer,Teenager
+32,"['Shampoo', 'Soap', 'Deodorant']",Winter,Professional
+33,"['Milk', 'Bread', 'Eggs', 'Butter']",Summer,Senior Citizen
+34,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Mayonnaise']",Spring,Senior Citizen
+35,"['Coffee', 'Milk', 'Bread', 'Eggs']",Summer,Student
+36,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Light Bulbs']",Spring,Middle-Aged
+37,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Light Bulbs']",Summer,Homemaker
+38,"['Baby Wipes', 'Diapers', 'Milk']",Spring,Retiree
+39,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Spring,Professional
+40,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Fall,Senior Citizen
+41,"['Shampoo', 'Soap', 'Deodorant']",Winter,Professional
+42,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Fall,Professional
+43,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Winter,Student
+44,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars']",Spring,Young Adult
+45,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Ice Cream']",Summer,Student
+46,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Soap', 'Mustard']",Fall,Teenager
+47,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Butter']",Winter,Student
+48,"['Milk', 'Bread', 'Eggs', 'Butter']",Fall,Young Adult
+49,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Spring,Young Adult
+50,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Shaving Cream']",Summer,Senior Citizen
+51,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Spring,Middle-Aged
+52,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Ice Cream', 'Deodorant']",Winter,Young Adult
+53,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Cereal']",Spring,Young Adult
+54,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Spring,Senior Citizen
+55,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Summer,Teenager
+56,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Vinegar']",Summer,Senior Citizen
+57,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Milk', 'Pickles', 'Toothbrush']",Winter,Middle-Aged
+58,"['Milk', 'Bread', 'Eggs', 'Butter']",Fall,Homemaker
+59,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Toothbrush', 'Chips']",Spring,Senior Citizen
+60,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Jam', 'Potatoes']",Winter,Homemaker
+61,"['Baby Wipes', 'Diapers', 'Milk']",Fall,Middle-Aged
+62,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Soda']",Fall,Senior Citizen
+63,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Tea']",Winter,Young Adult
+64,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars']",Fall,Retiree
+65,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Cleaning Spray', 'Mayonnaise']",Winter,Young Adult
+66,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Coffee']",Fall,Professional
+67,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Summer,Homemaker
+68,"['Milk', 'Bread', 'Eggs']",Winter,Senior Citizen
+69,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Shower Gel']",Summer,Young Adult
+70,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Ice Cream']",Summer,Young Adult
+71,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Spinach']",Summer,Teenager
+72,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Cleaning Spray', 'Vacuum Cleaner']",Winter,Young Adult
+73,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Syrup', 'Honey']",Winter,Retiree
+74,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Fall,Professional
+75,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Vinegar']",Summer,Retiree
+76,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Baby Wipes']",Spring,Retiree
+77,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Shower Gel']",Winter,Homemaker
+78,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Shower Gel', 'Diapers', 'Bath Towels']",Summer,Teenager
+79,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Laundry Detergent']",Fall,Senior Citizen
+80,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Paper Towels', 'Salmon']",Spring,Senior Citizen
+81,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Cheese']",Winter,Young Adult
+82,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Summer,Teenager
+83,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Spring,Teenager
+84,"['Milk', 'Bread', 'Eggs', 'Butter']",Spring,Homemaker
+85,"['Tea', 'Honey', 'Bread', 'Butter']",Spring,Young Adult
+86,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Trash Bags', 'Chicken']",Summer,Teenager
+87,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Shaving Cream', 'Rice']",Spring,Young Adult
+88,"['Coffee', 'Milk', 'Bread']",Fall,Senior Citizen
+89,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Eggs', 'Extension Cords']",Summer,Professional
+90,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Fall,Senior Citizen
+91,"['Salmon', 'Tomatoes', 'Olive Oil']",Winter,Teenager
+92,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Fall,Teenager
+93,"['Rice', 'Chicken', 'Spinach']",Fall,Teenager
+94,"['Apple', 'Banana', 'Orange']",Winter,Middle-Aged
+95,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Fall,Homemaker
+96,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Cheese', 'Olive Oil']",Winter,Teenager
+97,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Trash Bags']",Spring,Professional
+98,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Fall,Teenager
+99,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Winter,Student
+100,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Spring,Young Adult
+101,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Air Freshener', 'Pickles']",Fall,Professional
+102,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Summer,Student
+103,"['Milk', 'Bread', 'Eggs']",Fall,Young Adult
+104,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Ice Cream', 'Banana']",Winter,Teenager
+105,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Spinach']",Spring,Professional
+106,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Fall,Professional
+107,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Garden Hose']",Summer,Senior Citizen
+108,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Extension Cords', 'Dish Soap']",Spring,Professional
+109,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Mayonnaise', 'Syrup']",Spring,Young Adult
+110,"['Apple', 'Banana', 'Orange', 'Yogurt']",Spring,Senior Citizen
+111,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Tea', 'Orange', 'Vinegar']",Fall,Teenager
+112,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Syrup', 'Extension Cords']",Summer,Senior Citizen
+113,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Spring,Homemaker
+114,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Power Strips']",Spring,Teenager
+115,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Hand Sanitizer', 'Peanut Butter']",Winter,Teenager
+116,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Laundry Detergent']",Fall,Student
+117,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Vinegar']",Spring,Student
+118,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Pasta']",Winter,Student
+119,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Sponges']",Fall,Middle-Aged
+120,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Cereal']",Winter,Teenager
+121,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Fall,Middle-Aged
+122,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Mop']",Spring,Retiree
+123,"['Baby Wipes', 'Diapers', 'Milk']",Summer,Student
+124,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Coffee', 'Cleaning Spray']",Winter,Professional
+125,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Cereal', 'Water']",Spring,Senior Citizen
+126,"['Chicken', 'Tomatoes', 'Onions']",Summer,Teenager
+127,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Mop']",Winter,Retiree
+128,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Shower Gel', 'Cereal Bars']",Summer,Professional
+129,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Fall,Teenager
+130,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Tissues']",Fall,Middle-Aged
+131,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Toilet Paper', 'Canned Soup']",Winter,Retiree
+132,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Potatoes']",Summer,Teenager
+133,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Spring,Teenager
+134,"['Chicken', 'Tomatoes', 'Onions']",Winter,Student
+135,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Winter,Homemaker
+136,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Olive Oil']",Fall,Retiree
+137,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Spring,Teenager
+138,"['Shampoo', 'Soap', 'Deodorant']",Fall,Middle-Aged
+139,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Tuna', 'Honey']",Summer,Young Adult
+140,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Vacuum Cleaner']",Summer,Teenager
+141,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Vinegar', 'Paper Towels']",Fall,Teenager
+142,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Summer,Professional
+143,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Extension Cords', 'Dish Soap']",Fall,Teenager
+144,"['Pasta', 'Tomatoes', 'Cheese']",Summer,Senior Citizen
+145,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Lawn Mower', 'Tea', 'Carrots']",Winter,Student
+146,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Iron']",Winter,Student
+147,"['Tea', 'Honey', 'Bread', 'Butter']",Summer,Student
+148,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Yogurt']",Winter,Homemaker
+149,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars']",Winter,Young Adult
+150,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Dishware', 'Razors']",Fall,Young Adult
+151,"['Coffee', 'Milk', 'Bread']",Summer,Retiree
+152,"['Pasta', 'Tomatoes', 'Cheese']",Fall,Professional
+153,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Syrup', 'Light Bulbs', 'Hair Gel']",Fall,Professional
+154,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Trash Bags', 'Onions']",Fall,Retiree
+155,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Paper Towels']",Fall,Senior Citizen
+156,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Winter,Professional
+157,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Bath Towels']",Winter,Middle-Aged
+158,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Extension Cords', 'Bread']",Winter,Student
+159,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Spring,Middle-Aged
+160,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Spring,Teenager
+161,"['Chicken', 'Tomatoes', 'Onions']",Fall,Retiree
+162,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Summer,Retiree
+163,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Summer,Young Adult
+164,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Spring,Middle-Aged
+165,"['Tea', 'Honey', 'Bread']",Summer,Student
+166,"['Milk', 'Bread', 'Eggs']",Spring,Teenager
+167,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Mop']",Summer,Homemaker
+168,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Onions']",Winter,Senior Citizen
+169,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Sponges']",Winter,Professional
+170,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Canned Soup']",Summer,Professional
+171,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Insect Repellent', 'Light Bulbs', 'Ironing Board']",Fall,Senior Citizen
+172,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Toilet Paper']",Spring,Professional
+173,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Winter,Middle-Aged
+174,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Hand Sanitizer']",Fall,Student
+175,"['Beef', 'Potatoes', 'Carrots']",Spring,Professional
+176,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Spring,Middle-Aged
+177,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Baby Wipes']",Winter,Homemaker
+178,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Deodorant', 'Ice Cream']",Summer,Young Adult
+179,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'BBQ Sauce']",Spring,Student
+180,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Dish Soap', 'Garden Hose']",Spring,Student
+181,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Fall,Homemaker
+182,"['Shampoo', 'Soap', 'Deodorant']",Summer,Homemaker
+183,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Hair Gel']",Fall,Young Adult
+184,"['Beef', 'Potatoes', 'Carrots']",Spring,Young Adult
+185,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Winter,Senior Citizen
+186,"['Rice', 'Chicken', 'Spinach']",Fall,Senior Citizen
+187,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Extension Cords', 'Sponges', 'Trash Cans']",Fall,Homemaker
+188,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Summer,Young Adult
+189,"['Tea', 'Honey', 'Bread']",Winter,Senior Citizen
+190,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Hair Gel', 'Bath Towels']",Summer,Middle-Aged
+191,"['Chicken', 'Tomatoes', 'Onions']",Fall,Senior Citizen
+192,"['Chips', 'Soda', 'Peanut Butter']",Fall,Young Adult
+193,"['Tea', 'Honey', 'Bread', 'Butter']",Winter,Senior Citizen
+194,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Fall,Retiree
+195,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Eggs', 'Mop']",Spring,Retiree
+196,"['Light Bulbs', 'Extension Cords', 'Power Strips']",Summer,Student
+197,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Iron', 'Bread']",Spring,Young Adult
+198,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Paper Towels', 'Plant Fertilizer', 'Light Bulbs']",Fall,Middle-Aged
+199,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Spring,Middle-Aged
+200,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Water']",Winter,Homemaker
+201,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Coffee']",Winter,Teenager
+202,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Tissues']",Summer,Middle-Aged
+203,"['Chips', 'Soda', 'Peanut Butter']",Fall,Professional
+204,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Potatoes', 'Honey']",Winter,Teenager
+205,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Winter,Senior Citizen
+206,"['Tea', 'Honey', 'Bread']",Fall,Professional
+207,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Spring,Young Adult
+208,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Water', 'Feminine Hygiene Products']",Spring,Student
+209,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Shampoo', 'Salmon', 'Trash Cans']",Winter,Middle-Aged
+210,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Winter,Retiree
+211,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Spring,Homemaker
+212,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Insect Repellent', 'Power Strips']",Summer,Young Adult
+213,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Cleaning Spray']",Fall,Retiree
+214,"['Rice', 'Chicken', 'Spinach', 'Olive Oil']",Fall,Teenager
+215,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Shaving Cream']",Winter,Student
+216,"['Tea', 'Honey', 'Bread', 'Butter']",Summer,Student
+217,"['Milk', 'Bread', 'Eggs']",Fall,Professional
+218,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Peanut Butter', 'Tissues']",Summer,Senior Citizen
+219,"['Chicken', 'Tomatoes', 'Onions']",Winter,Homemaker
+220,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Summer,Homemaker
+221,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Summer,Homemaker
+222,"['Coffee', 'Milk', 'Bread']",Spring,Homemaker
+223,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Ironing Board']",Winter,Professional
+224,"['Tea', 'Honey', 'Bread']",Summer,Senior Citizen
+225,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Milk', 'Chicken', 'Cleaning Rags']",Spring,Retiree
+226,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Fall,Retiree
+227,"['Chips', 'Soda', 'Peanut Butter']",Spring,Senior Citizen
+228,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Potatoes', 'Shower Gel', 'Shaving Cream']",Spring,Middle-Aged
+229,"['Tea', 'Honey', 'Bread', 'Butter']",Spring,Middle-Aged
+230,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Fall,Young Adult
+231,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Air Freshener', 'Pancake Mix', 'Shrimp']",Winter,Homemaker
+232,"['Coffee', 'Milk', 'Bread']",Fall,Student
+233,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Dishware', 'Trash Bags', 'Jam']",Summer,Student
+234,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Spring,Middle-Aged
+235,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Cleaning Spray']",Winter,Middle-Aged
+236,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Cheese', 'Dish Soap']",Summer,Student
+237,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Fall,Student
+238,"['Rice', 'Chicken', 'Spinach']",Fall,Senior Citizen
+239,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Winter,Middle-Aged
+240,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Onions', 'Tuna']",Winter,Homemaker
+241,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Olive Oil']",Fall,Middle-Aged
+242,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Winter,Middle-Aged
+243,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Winter,Middle-Aged
+244,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Honey', 'Chicken', 'Onions']",Summer,Teenager
+245,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Fall,Teenager
+246,"['Apple', 'Banana', 'Orange']",Winter,Young Adult
+247,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Butter', 'Chips']",Fall,Student
+248,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Razors']",Summer,Professional
+249,"['Apple', 'Banana', 'Orange']",Fall,Middle-Aged
+250,"['Rice', 'Chicken', 'Spinach']",Fall,Senior Citizen
+251,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Fall,Professional
+252,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Dustpan', 'Toothbrush', 'Salmon']",Summer,Young Adult
+253,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Beef']",Summer,Student
+254,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Fall,Professional
+255,"['Coffee', 'Milk', 'Bread', 'Eggs']",Fall,Professional
+256,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Summer,Middle-Aged
+257,"['Pasta', 'Tomatoes', 'Cheese']",Spring,Student
+258,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Lawn Mower', 'Diapers']",Spring,Teenager
+259,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Soda', 'Air Freshener', 'Honey']",Winter,Student
+260,"['Rice', 'Chicken', 'Spinach', 'Olive Oil']",Winter,Senior Citizen
+261,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Fall,Middle-Aged
+262,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Shaving Cream', 'Mop']",Spring,Middle-Aged
+263,"['Apple', 'Banana', 'Orange', 'Yogurt']",Spring,Homemaker
+264,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Fall,Retiree
+265,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Cleaning Rags']",Winter,Student
+266,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Butter']",Winter,Retiree
+267,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Spinach', 'Coffee']",Winter,Student
+268,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Ice Cream']",Summer,Student
+269,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Hand Sanitizer']",Spring,Retiree
+270,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Eggs']",Fall,Professional
+271,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Fall,Middle-Aged
+272,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Ketchup', 'Iron']",Winter,Homemaker
+273,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Shrimp']",Fall,Teenager
+274,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Fall,Young Adult
+275,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Extension Cords', 'Soap']",Winter,Student
+276,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Spring,Senior Citizen
+277,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars']",Summer,Homemaker
+278,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Summer,Homemaker
+279,"['Chips', 'Soda', 'Peanut Butter']",Winter,Middle-Aged
+280,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Baby Wipes']",Winter,Homemaker
+281,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Dustpan', 'Mustard']",Fall,Teenager
+282,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Fall,Student
+283,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars']",Summer,Student
+284,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Mustard']",Fall,Student
+285,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Lawn Mower']",Winter,Senior Citizen
+286,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Spring,Middle-Aged
+287,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Jam', 'Air Freshener']",Fall,Student
+288,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Vacuum Cleaner']",Summer,Retiree
+289,"['Milk', 'Bread', 'Eggs']",Winter,Middle-Aged
+290,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Winter,Teenager
+291,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Spring,Professional
+292,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Winter,Young Adult
+293,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Feminine Hygiene Products']",Summer,Student
+294,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels']",Spring,Middle-Aged
+295,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Dishware', 'Trash Cans']",Winter,Student
+296,"['Apple', 'Banana', 'Orange', 'Yogurt']",Winter,Student
+297,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags']",Summer,Young Adult
+298,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Dish Soap']",Spring,Young Adult
+299,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Canned Soup']",Summer,Teenager
+300,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Shampoo', 'Soda', 'Light Bulbs']",Spring,Student
+301,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Beef']",Fall,Young Adult
+302,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Beef', 'Tea']",Summer,Retiree
+303,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Bread']",Winter,Retiree
+304,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Power Strips', 'Cheese']",Winter,Middle-Aged
+305,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Summer,Young Adult
+306,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Dustpan', 'Cleaning Spray', 'Chicken']",Summer,Teenager
+307,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Toilet Paper']",Winter,Homemaker
+308,"['Baby Wipes', 'Diapers', 'Milk']",Summer,Professional
+309,"['Milk', 'Bread', 'Eggs']",Winter,Homemaker
+310,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Pancake Mix']",Winter,Senior Citizen
+311,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Fall,Professional
+312,"['Shampoo', 'Soap', 'Deodorant']",Fall,Teenager
+313,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Bath Towels', 'Hair Gel']",Fall,Young Adult
+314,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Chicken', 'Orange']",Winter,Homemaker
+315,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Milk']",Spring,Teenager
+316,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Honey']",Spring,Senior Citizen
+317,"['Rice', 'Chicken', 'Spinach']",Summer,Student
+318,"['Apple', 'Banana', 'Orange', 'Yogurt']",Fall,Young Adult
+319,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Baby Wipes']",Spring,Young Adult
+320,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Garden Hose', 'Cleaning Rags', 'Spinach', 'Toothbrush']",Winter,Middle-Aged
+321,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Winter,Retiree
+322,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Soda']",Spring,Senior Citizen
+323,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Summer,Middle-Aged
+324,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Tissues']",Spring,Retiree
+325,"['Milk', 'Bread', 'Eggs']",Summer,Retiree
+326,"['Rice', 'Chicken', 'Spinach']",Summer,Retiree
+327,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Summer,Senior Citizen
+328,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels']",Winter,Teenager
+329,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Water', 'Syrup']",Winter,Teenager
+330,"['Chicken', 'Tomatoes', 'Onions']",Summer,Young Adult
+331,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Summer,Retiree
+332,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Winter,Middle-Aged
+333,"['Coffee', 'Milk', 'Bread', 'Eggs']",Summer,Teenager
+334,"['Shampoo', 'Soap', 'Deodorant']",Spring,Homemaker
+335,"['Tea', 'Honey', 'Bread', 'Butter']",Summer,Professional
+336,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Banana', 'Mayonnaise']",Winter,Middle-Aged
+337,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Sponges', 'Carrots']",Winter,Homemaker
+338,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Bath Towels', 'Coffee']",Winter,Young Adult
+339,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Summer,Retiree
+340,"['Chips', 'Soda', 'Peanut Butter']",Fall,Senior Citizen
+341,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'BBQ Sauce']",Spring,Homemaker
+342,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Hair Gel', 'Ironing Board', 'Trash Bags']",Spring,Young Adult
+343,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Laundry Detergent', 'Shampoo']",Spring,Retiree
+344,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Peanut Butter', 'Potatoes']",Spring,Young Adult
+345,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Winter,Professional
+346,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Plant Fertilizer', 'Olive Oil']",Winter,Middle-Aged
+347,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Cheese', 'Broom']",Fall,Homemaker
+348,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Vinegar', 'Eggs']",Winter,Middle-Aged
+349,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Winter,Senior Citizen
+350,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Cheese', 'Insect Repellent', 'Tea']",Spring,Professional
+351,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Hair Gel']",Winter,Middle-Aged
+352,"['Beef', 'Potatoes', 'Carrots']",Fall,Teenager
+353,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Winter,Teenager
+354,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Ice Cream', 'Onions']",Spring,Middle-Aged
+355,"['Pasta', 'Tomatoes', 'Cheese']",Summer,Young Adult
+356,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Shrimp']",Winter,Young Adult
+357,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Laundry Detergent']",Fall,Teenager
+358,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Summer,Teenager
+359,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Fall,Homemaker
+360,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Insect Repellent']",Fall,Senior Citizen
+361,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Soda', 'Canned Soup']",Summer,Teenager
+362,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Winter,Retiree
+363,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Pickles', 'Feminine Hygiene Products']",Summer,Young Adult
+364,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Paper Towels']",Summer,Teenager
+365,"['Tea', 'Honey', 'Bread', 'Butter']",Fall,Retiree
+366,"['Coffee', 'Milk', 'Bread']",Winter,Teenager
+367,"['Chips', 'Soda', 'Peanut Butter']",Fall,Professional
+368,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Deodorant', 'Rice']",Spring,Senior Citizen
+369,"['Tea', 'Honey', 'Bread']",Fall,Retiree
+370,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Tissues']",Winter,Young Adult
+371,"['Beef', 'Potatoes', 'Carrots']",Fall,Senior Citizen
+372,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Chicken']",Summer,Middle-Aged
+373,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Toilet Paper']",Fall,Teenager
+374,"['Chicken', 'Tomatoes', 'Onions']",Spring,Homemaker
+375,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Ice Cream', 'Rice']",Summer,Young Adult
+376,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Winter,Senior Citizen
+377,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Tissues']",Winter,Homemaker
+378,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Mustard', 'Pickles']",Spring,Professional
+379,"['Tea', 'Honey', 'Bread', 'Butter']",Winter,Professional
+380,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Trash Cans', 'Chips']",Winter,Professional
+381,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Toilet Paper', 'Insect Repellent', 'Pasta']",Fall,Professional
+382,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Fall,Professional
+383,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Tuna']",Summer,Senior Citizen
+384,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Bath Towels']",Summer,Young Adult
+385,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Shrimp']",Spring,Middle-Aged
+386,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Shrimp', 'Cereal Bars']",Winter,Senior Citizen
+387,"['Salmon', 'Tomatoes', 'Olive Oil']",Spring,Retiree
+388,"['Coffee', 'Milk', 'Bread', 'Eggs']",Fall,Young Adult
+389,"['Tea', 'Honey', 'Bread']",Spring,Student
+390,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Dishware', 'Potatoes']",Summer,Senior Citizen
+391,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Soda']",Fall,Middle-Aged
+392,"['Pasta', 'Tomatoes', 'Cheese']",Summer,Retiree
+393,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Vacuum Cleaner', 'Dish Soap']",Summer,Retiree
+394,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Fall,Young Adult
+395,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Tea', 'Lawn Mower']",Spring,Young Adult
+396,"['Tea', 'Honey', 'Bread', 'Butter']",Fall,Retiree
+397,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Sponges', 'Tuna', 'Lawn Mower']",Winter,Senior Citizen
+398,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Butter']",Fall,Middle-Aged
+399,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Canned Soup', 'Light Bulbs', 'Apple']",Winter,Middle-Aged
+400,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Bath Towels']",Summer,Senior Citizen
+401,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Fall,Middle-Aged
+402,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Spring,Homemaker
+403,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Carrots']",Spring,Senior Citizen
+404,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Spring,Middle-Aged
+405,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Shaving Cream']",Summer,Homemaker
+406,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Vinegar', 'Butter']",Spring,Homemaker
+407,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Eggs', 'Salmon']",Winter,Homemaker
+408,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Beef']",Spring,Retiree
+409,"['Dish Soap', 'Laundry Detergent', 'Trash Bags']",Fall,Middle-Aged
+410,"['Light Bulbs', 'Extension Cords', 'Power Strips']",Spring,Young Adult
+411,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Mayonnaise', 'Bread']",Winter,Retiree
+412,"['Chicken', 'Tomatoes', 'Onions']",Winter,Middle-Aged
+413,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Shrimp', 'Honey', 'Pickles']",Spring,Retiree
+414,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Onions', 'Soda']",Summer,Senior Citizen
+415,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Olive Oil']",Winter,Professional
+416,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Fall,Young Adult
+417,"['Dish Soap', 'Laundry Detergent', 'Trash Bags']",Spring,Professional
+418,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Mayonnaise']",Fall,Senior Citizen
+419,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Spring,Student
+420,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Winter,Professional
+421,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Olive Oil']",Spring,Teenager
+422,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Water']",Summer,Professional
+423,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Banana']",Fall,Student
+424,"['Shampoo', 'Soap', 'Deodorant']",Fall,Senior Citizen
+425,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Syrup']",Spring,Teenager
+426,"['Rice', 'Chicken', 'Spinach', 'Olive Oil']",Fall,Young Adult
+427,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Lawn Mower']",Spring,Retiree
+428,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Summer,Homemaker
+429,"['Rice', 'Chicken', 'Spinach']",Winter,Retiree
+430,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Spring,Middle-Aged
+431,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Spring,Senior Citizen
+432,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Coffee', 'Water']",Winter,Homemaker
+433,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Summer,Teenager
+434,"['Beef', 'Potatoes', 'Carrots']",Winter,Homemaker
+435,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Shampoo']",Winter,Student
+436,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Trash Cans']",Winter,Homemaker
+437,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Butter', 'Potatoes']",Winter,Middle-Aged
+438,"['Rice', 'Chicken', 'Spinach']",Summer,Senior Citizen
+439,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Laundry Detergent']",Summer,Retiree
+440,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Winter,Student
+441,"['Apple', 'Banana', 'Orange', 'Yogurt']",Spring,Young Adult
+442,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Winter,Professional
+443,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Mustard']",Fall,Professional
+444,"['Chicken', 'Tomatoes', 'Onions']",Summer,Middle-Aged
+445,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Winter,Homemaker
+446,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Syrup', 'Pasta']",Winter,Retiree
+447,"['Chicken', 'Tomatoes', 'Onions']",Summer,Young Adult
+448,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Spring,Homemaker
+449,"['Chicken', 'Tomatoes', 'Onions']",Fall,Professional
+450,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Spinach', 'Rice', 'Lawn Mower']",Winter,Teenager
+451,"['Milk', 'Bread', 'Eggs', 'Butter']",Fall,Student
+452,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Orange', 'Vacuum Cleaner']",Summer,Student
+453,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Winter,Young Adult
+454,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Trash Cans', 'Honey']",Spring,Senior Citizen
+455,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Fall,Senior Citizen
+456,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Onions', 'Chips']",Summer,Homemaker
+457,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels']",Summer,Young Adult
+458,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Peanut Butter']",Spring,Retiree
+459,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars']",Fall,Homemaker
+460,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Plant Fertilizer']",Fall,Young Adult
+461,"['Rice', 'Chicken', 'Spinach']",Summer,Retiree
+462,"['Milk', 'Bread', 'Eggs', 'Butter']",Fall,Young Adult
+463,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Tomatoes', 'Carrots']",Summer,Professional
+464,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Eggs', 'Shaving Cream']",Spring,Middle-Aged
+465,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Shrimp', 'Cereal', 'Laundry Detergent']",Winter,Middle-Aged
+466,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'BBQ Sauce']",Fall,Student
+467,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Apple']",Spring,Young Adult
+468,"['Chips', 'Soda', 'Peanut Butter']",Winter,Young Adult
+469,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Fall,Young Adult
+470,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Shampoo']",Spring,Student
+471,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Spring,Homemaker
+472,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Cleaning Spray']",Winter,Middle-Aged
+473,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Winter,Professional
+474,"['Tea', 'Honey', 'Bread']",Fall,Student
+475,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Winter,Young Adult
+476,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Fall,Teenager
+477,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Laundry Detergent']",Summer,Senior Citizen
+478,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Summer,Retiree
+479,"['Dish Soap', 'Laundry Detergent', 'Trash Bags']",Spring,Senior Citizen
+480,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Spinach']",Spring,Student
+481,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Fall,Professional
+482,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Water']",Winter,Teenager
+483,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Fall,Senior Citizen
+484,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Winter,Teenager
+485,"['Coffee', 'Milk', 'Bread']",Summer,Professional
+486,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Spring,Senior Citizen
+487,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Bath Towels']",Fall,Professional
+488,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Broom']",Summer,Professional
+489,"['Tea', 'Honey', 'Bread', 'Butter']",Spring,Senior Citizen
+490,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Spring,Professional
+491,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Ironing Board']",Spring,Senior Citizen
+492,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Bread', 'Tuna']",Spring,Professional
+493,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Coffee']",Fall,Senior Citizen
+494,"['Coffee', 'Milk', 'Bread']",Summer,Student
+495,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Insect Repellent', 'Iron']",Winter,Homemaker
+496,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Fall,Homemaker
+497,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Water', 'Pickles', 'Sponges']",Spring,Retiree
+498,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Cleaning Spray', 'Canned Soup', 'Peanut Butter']",Winter,Professional
+499,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Spring,Young Adult
+500,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Broom', 'Hand Sanitizer']",Spring,Young Adult
+501,"['Apple', 'Banana', 'Orange']",Winter,Homemaker
+502,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Ketchup']",Winter,Professional
+503,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Winter,Teenager
+504,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Spring,Student
+505,"['Milk', 'Bread', 'Eggs', 'Butter']",Summer,Retiree
+506,"['Coffee', 'Milk', 'Bread', 'Eggs']",Summer,Homemaker
+507,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Iron']",Winter,Middle-Aged
+508,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Mayonnaise', 'Paper Towels']",Winter,Professional
+509,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Fall,Professional
+510,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Fall,Student
+511,"['Coffee', 'Milk', 'Bread', 'Eggs']",Spring,Senior Citizen
+512,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Shrimp']",Fall,Senior Citizen
+513,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Summer,Teenager
+514,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Broom', 'Soda', 'Rice']",Summer,Student
+515,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Salmon', 'Syrup', 'Garden Hose']",Fall,Professional
+516,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Fall,Student
+517,"['Chips', 'Soda', 'Peanut Butter']",Spring,Teenager
+518,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Broom', 'Beef']",Winter,Student
+519,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Summer,Middle-Aged
+520,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Tuna']",Fall,Young Adult
+521,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Apple']",Fall,Retiree
+522,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Lawn Mower']",Spring,Young Adult
+523,"['Chips', 'Soda', 'Peanut Butter']",Spring,Retiree
+524,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Spring,Homemaker
+525,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'BBQ Sauce']",Summer,Professional
+526,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Fall,Teenager
+527,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Laundry Detergent']",Fall,Retiree
+528,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Spring,Young Adult
+529,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Orange', 'Hair Gel']",Spring,Homemaker
+530,"['Salmon', 'Tomatoes', 'Olive Oil']",Spring,Senior Citizen
+531,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Beef', 'Ironing Board', 'Jam']",Summer,Retiree
+532,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Soda']",Spring,Student
+533,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Diapers', 'Ice Cream']",Spring,Student
+534,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Summer,Student
+535,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Summer,Homemaker
+536,"['Baby Wipes', 'Diapers', 'Milk']",Spring,Professional
+537,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Lawn Mower']",Winter,Young Adult
+538,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Summer,Teenager
+539,"['Coffee', 'Milk', 'Bread', 'Eggs']",Spring,Student
+540,"['Beef', 'Potatoes', 'Carrots']",Spring,Young Adult
+541,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Shampoo', 'Deodorant']",Fall,Professional
+542,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Pancake Mix']",Winter,Student
+543,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Spring,Young Adult
+544,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Winter,Middle-Aged
+545,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Salmon']",Winter,Professional
+546,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Cleaning Spray', 'Potatoes', 'Milk']",Fall,Homemaker
+547,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Soap', 'Dustpan']",Spring,Senior Citizen
+548,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Air Freshener', 'Toothbrush']",Winter,Young Adult
+549,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Banana']",Summer,Teenager
+550,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Fall,Student
+551,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Ironing Board']",Summer,Professional
+552,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Lawn Mower']",Fall,Professional
+553,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Ice Cream']",Winter,Homemaker
+554,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Butter']",Fall,Retiree
+555,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Soap', 'Razors']",Fall,Teenager
+556,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Chicken', 'Yogurt']",Summer,Homemaker
+557,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Spring,Homemaker
+558,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Cleaning Rags', 'Shrimp']",Winter,Professional
+559,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Cereal Bars']",Summer,Teenager
+560,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Soap']",Spring,Professional
+561,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Toilet Paper']",Spring,Homemaker
+562,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Light Bulbs', 'Air Freshener', 'Mop']",Summer,Young Adult
+563,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Power Strips']",Winter,Retiree
+564,"['Coffee', 'Milk', 'Bread', 'Eggs']",Winter,Student
+565,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Fall,Middle-Aged
+566,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Pasta', 'Broom']",Fall,Professional
+567,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Garden Hose', 'Air Freshener']",Winter,Student
+568,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Banana']",Summer,Homemaker
+569,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Ketchup']",Summer,Student
+570,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Spring,Middle-Aged
+571,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Ice Cream', 'Vacuum Cleaner', 'Garden Hose']",Winter,Retiree
+572,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Spinach']",Fall,Homemaker
+573,"['Milk', 'Bread', 'Eggs', 'Butter']",Fall,Retiree
+574,"['Tea', 'Honey', 'Bread', 'Butter']",Spring,Young Adult
+575,"['Shampoo', 'Soap', 'Deodorant']",Winter,Student
+576,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Spring,Middle-Aged
+577,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Spring,Student
+578,"['Rice', 'Chicken', 'Spinach', 'Olive Oil']",Summer,Professional
+579,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Diapers', 'Dishware']",Winter,Professional
+580,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Fall,Student
+581,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Garden Hose']",Summer,Retiree
+582,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Fall,Homemaker
+583,"['Light Bulbs', 'Extension Cords', 'Power Strips']",Fall,Retiree
+584,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Spring,Professional
+585,"['Apple', 'Banana', 'Orange', 'Yogurt']",Winter,Professional
+586,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Onions']",Fall,Homemaker
+587,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Fall,Professional
+588,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Syrup']",Winter,Senior Citizen
+589,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Carrots', 'Shower Gel']",Spring,Professional
+590,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Spring,Student
+591,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Iron']",Winter,Senior Citizen
+592,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Summer,Young Adult
+593,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Dishware', 'Tea', 'Tuna']",Fall,Homemaker
+594,"['Baby Wipes', 'Diapers', 'Milk']",Winter,Professional
+595,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Toothbrush']",Summer,Young Adult
+596,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Spring,Young Adult
+597,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Ironing Board']",Spring,Student
+598,"['Salmon', 'Tomatoes', 'Olive Oil']",Summer,Teenager
+599,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Spring,Retiree
+600,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Tissues', 'Shampoo', 'Vacuum Cleaner']",Summer,Middle-Aged
+601,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Summer,Retiree
+602,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Pickles']",Winter,Teenager
+603,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Spring,Student
+604,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Spring,Professional
+605,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Broom']",Spring,Senior Citizen
+606,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Winter,Young Adult
+607,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Extension Cords']",Spring,Senior Citizen
+608,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Olive Oil']",Summer,Young Adult
+609,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Pasta', 'Plant Fertilizer']",Summer,Teenager
+610,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Summer,Professional
+611,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Vinegar', 'Potatoes']",Fall,Senior Citizen
+612,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Potatoes', 'Canned Soup', 'Ice Cream']",Fall,Student
+613,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Hair Gel', 'Razors']",Spring,Student
+614,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Fall,Teenager
+615,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Iron']",Summer,Retiree
+616,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Fall,Professional
+617,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Diapers', 'Shampoo']",Spring,Teenager
+618,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Air Freshener', 'Mustard', 'Extension Cords', 'Cereal']",Winter,Homemaker
+619,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Salmon']",Summer,Young Adult
+620,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Spring,Young Adult
+621,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Dustpan', 'Hand Sanitizer']",Spring,Student
+622,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Tissues']",Winter,Young Adult
+623,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Power Strips', 'Tuna']",Fall,Young Adult
+624,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Summer,Senior Citizen
+625,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Winter,Young Adult
+626,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Pasta']",Spring,Professional
+627,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Salmon', 'Iron', 'Dishware']",Winter,Senior Citizen
+628,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Trash Cans']",Summer,Teenager
+629,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Toothbrush']",Summer,Student
+630,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Cheese', 'Coffee']",Winter,Student
+631,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Spring,Homemaker
+632,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Spring,Young Adult
+633,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Syrup', 'Bath Towels']",Fall,Student
+634,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Mustard', 'Baby Wipes']",Summer,Middle-Aged
+635,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Jam', 'Water', 'Lawn Mower']",Winter,Young Adult
+636,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Vinegar']",Summer,Professional
+637,"['Apple', 'Banana', 'Orange', 'Yogurt']",Winter,Homemaker
+638,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Tuna']",Winter,Professional
+639,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'BBQ Sauce', 'Shaving Cream']",Spring,Senior Citizen
+640,"['Light Bulbs', 'Extension Cords', 'Power Strips']",Summer,Teenager
+641,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Ketchup']",Fall,Retiree
+642,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Vacuum Cleaner', 'Rice']",Spring,Middle-Aged
+643,"['Apple', 'Banana', 'Orange']",Fall,Senior Citizen
+644,"['Beef', 'Potatoes', 'Carrots']",Spring,Professional
+645,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Fall,Retiree
+646,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Toilet Paper', 'Hand Sanitizer']",Spring,Student
+647,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Broom', 'Ice Cream']",Fall,Middle-Aged
+648,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Bath Towels', 'Lawn Mower', 'Jam']",Winter,Senior Citizen
+649,"['Chips', 'Soda', 'Peanut Butter']",Winter,Professional
+650,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Hair Gel']",Summer,Retiree
+651,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Baby Wipes', 'Deodorant']",Spring,Student
+652,"['Apple', 'Banana', 'Orange']",Summer,Teenager
+653,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Summer,Teenager
+654,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Summer,Retiree
+655,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Spring,Professional
+656,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Cleaning Rags']",Spring,Homemaker
+657,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Shaving Cream', 'Insect Repellent']",Fall,Teenager
+658,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Spring,Senior Citizen
+659,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Winter,Young Adult
+660,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Dustpan']",Fall,Homemaker
+661,"['Milk', 'Bread', 'Eggs']",Fall,Middle-Aged
+662,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Fall,Teenager
+663,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Razors']",Summer,Senior Citizen
+664,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Razors']",Summer,Young Adult
+665,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Winter,Senior Citizen
+666,"['Apple', 'Banana', 'Orange']",Summer,Senior Citizen
+667,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Dustpan', 'Bath Towels']",Fall,Teenager
+668,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Garden Hose']",Spring,Young Adult
+669,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Jam', 'Trash Bags']",Spring,Teenager
+670,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Syrup', 'Razors']",Fall,Middle-Aged
+671,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Beef', 'Toothbrush']",Summer,Student
+672,"['Beef', 'Potatoes', 'Carrots']",Winter,Student
+673,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Soap']",Winter,Professional
+674,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Fall,Student
+675,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Iron']",Fall,Teenager
+676,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges']",Summer,Student
+677,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Winter,Professional
+678,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Trash Bags']",Spring,Homemaker
+679,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Trash Cans', 'Cheese']",Summer,Professional
+680,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Water', 'Vinegar']",Summer,Young Adult
+681,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Onions', 'Orange']",Fall,Middle-Aged
+682,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Paper Towels']",Summer,Young Adult
+683,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars']",Fall,Teenager
+684,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Fall,Senior Citizen
+685,"['Coffee', 'Milk', 'Bread']",Summer,Middle-Aged
+686,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Spring,Senior Citizen
+687,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Power Strips', 'Vinegar']",Fall,Retiree
+688,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Feminine Hygiene Products']",Summer,Student
+689,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Fall,Senior Citizen
+690,"['Apple', 'Banana', 'Orange', 'Yogurt']",Fall,Professional
+691,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Fall,Homemaker
+692,"['Shampoo', 'Soap', 'Deodorant']",Summer,Professional
+693,"['Coffee', 'Milk', 'Bread', 'Eggs']",Spring,Young Adult
+694,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Mayonnaise']",Fall,Teenager
+695,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Summer,Homemaker
+696,"['Coffee', 'Milk', 'Bread', 'Eggs']",Fall,Senior Citizen
+697,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Beef']",Summer,Senior Citizen
+698,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Orange', 'Ketchup', 'Toilet Paper']",Spring,Retiree
+699,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Water', 'Canned Soup', 'Cereal']",Spring,Student
+700,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Ketchup', 'Razors']",Summer,Professional
+701,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Canned Soup', 'Rice']",Spring,Senior Citizen
+702,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Banana', 'Potatoes']",Winter,Young Adult
+703,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Winter,Professional
+704,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Deodorant', 'Bread']",Spring,Young Adult
+705,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Chips', 'Garden Hose']",Fall,Teenager
+706,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags']",Summer,Student
+707,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Sponges']",Winter,Student
+708,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Fall,Teenager
+709,"['Coffee', 'Milk', 'Bread', 'Eggs']",Winter,Student
+710,"['Pasta', 'Tomatoes', 'Cheese']",Winter,Young Adult
+711,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels']",Summer,Middle-Aged
+712,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Bath Towels']",Summer,Teenager
+713,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Winter,Middle-Aged
+714,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Dustpan']",Spring,Homemaker
+715,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Spring,Teenager
+716,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Winter,Teenager
+717,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Spinach', 'Razors']",Spring,Homemaker
+718,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Sponges']",Spring,Middle-Aged
+719,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Shaving Cream', 'Tomatoes']",Spring,Professional
+720,"['Pasta', 'Tomatoes', 'Cheese']",Spring,Retiree
+721,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Cereal Bars', 'Trash Cans', 'Honey']",Summer,Senior Citizen
+722,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags']",Winter,Senior Citizen
+723,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Winter,Middle-Aged
+724,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Bath Towels', 'Power Strips']",Fall,Middle-Aged
+725,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Shaving Cream', 'Laundry Detergent']",Fall,Retiree
+726,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Hair Gel', 'Ironing Board']",Fall,Middle-Aged
+727,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Feminine Hygiene Products', 'Apple']",Spring,Young Adult
+728,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Fall,Homemaker
+729,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Ironing Board', 'Mop']",Summer,Professional
+730,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Summer,Retiree
+731,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Butter', 'Lawn Mower']",Summer,Professional
+732,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Pasta', 'Sponges']",Spring,Student
+733,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Tomatoes']",Winter,Professional
+734,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Iron', 'Banana']",Winter,Homemaker
+735,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Chips']",Summer,Middle-Aged
+736,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Bread', 'Spinach']",Winter,Teenager
+737,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'BBQ Sauce']",Fall,Senior Citizen
+738,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Cheese']",Spring,Senior Citizen
+739,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Hand Sanitizer']",Winter,Young Adult
+740,"['Tea', 'Honey', 'Bread', 'Butter']",Winter,Senior Citizen
+741,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Garden Hose', 'Vacuum Cleaner']",Summer,Retiree
+742,"['Chicken', 'Tomatoes', 'Onions']",Spring,Senior Citizen
+743,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels']",Spring,Student
+744,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Winter,Homemaker
+745,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Spring,Professional
+746,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Honey']",Summer,Student
+747,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Chicken']",Spring,Middle-Aged
+748,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Mustard', 'Dishware']",Fall,Teenager
+749,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Carrots', 'Hair Gel']",Spring,Student
+750,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Fall,Homemaker
+751,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Milk']",Fall,Middle-Aged
+752,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Winter,Retiree
+753,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Chips']",Spring,Young Adult
+754,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Garden Hose', 'Carrots']",Fall,Middle-Aged
+755,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Fall,Retiree
+756,"['Baby Wipes', 'Diapers', 'Milk']",Fall,Retiree
+757,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Feminine Hygiene Products', 'Shrimp', 'Butter']",Winter,Retiree
+758,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Lawn Mower']",Fall,Middle-Aged
+759,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Mustard', 'Shrimp']",Summer,Young Adult
+760,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Laundry Detergent', 'Tuna']",Summer,Middle-Aged
+761,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Summer,Homemaker
+762,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Baby Wipes', 'Soda', 'Cleaning Spray']",Fall,Young Adult
+763,"['Tea', 'Honey', 'Bread', 'Butter']",Spring,Student
+764,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Spring,Middle-Aged
+765,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Shrimp', 'Broom', 'Iron']",Fall,Young Adult
+766,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Summer,Homemaker
+767,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Peanut Butter']",Summer,Retiree
+768,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Milk']",Winter,Middle-Aged
+769,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Honey', 'Dish Soap']",Winter,Middle-Aged
+770,"['Dish Soap', 'Laundry Detergent', 'Trash Bags']",Winter,Teenager
+771,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Honey']",Winter,Homemaker
+772,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Dustpan']",Winter,Student
+773,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Spring,Young Adult
+774,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Butter', 'Broom']",Summer,Senior Citizen
+775,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Tissues']",Summer,Teenager
+776,"['Chicken', 'Tomatoes', 'Onions']",Spring,Teenager
+777,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Cheese', 'Trash Cans', 'Shower Gel']",Summer,Senior Citizen
+778,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Potatoes', 'Rice', 'Shampoo']",Summer,Young Adult
+779,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Spinach']",Fall,Student
+780,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Spring,Student
+781,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Cleaning Rags']",Summer,Retiree
+782,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Toilet Paper', 'Baby Wipes']",Spring,Retiree
+783,"['Light Bulbs', 'Extension Cords', 'Power Strips']",Summer,Young Adult
+784,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Orange', 'Tuna']",Fall,Middle-Aged
+785,"['Light Bulbs', 'Extension Cords', 'Power Strips']",Winter,Young Adult
+786,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Vacuum Cleaner', 'Power Strips']",Summer,Teenager
+787,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags']",Fall,Senior Citizen
+788,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Dish Soap']",Spring,Student
+789,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Winter,Retiree
+790,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Spring,Teenager
+791,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags']",Fall,Young Adult
+792,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Fall,Retiree
+793,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Onions']",Spring,Retiree
+794,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Baby Wipes', 'Potatoes']",Summer,Homemaker
+795,"['Salmon', 'Tomatoes', 'Olive Oil']",Fall,Student
+796,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Winter,Homemaker
+797,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Winter,Teenager
+798,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Shrimp']",Summer,Teenager
+799,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Paper Towels', 'Baby Wipes']",Fall,Middle-Aged
+800,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Mustard']",Fall,Middle-Aged
+801,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Winter,Young Adult
+802,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Pancake Mix', 'Power Strips', 'Chicken']",Fall,Homemaker
+803,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Butter']",Fall,Retiree
+804,"['Baby Wipes', 'Diapers', 'Milk']",Summer,Professional
+805,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Air Freshener']",Summer,Retiree
+806,"['Beef', 'Potatoes', 'Carrots']",Summer,Retiree
+807,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags']",Spring,Homemaker
+808,"['Coffee', 'Milk', 'Bread']",Fall,Teenager
+809,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Ice Cream']",Fall,Homemaker
+810,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Fall,Student
+811,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Summer,Student
+812,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Insect Repellent']",Spring,Retiree
+813,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Fall,Retiree
+814,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Water']",Fall,Teenager
+815,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Onions', 'Trash Bags']",Spring,Professional
+816,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Butter']",Winter,Young Adult
+817,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Spring,Teenager
+818,"['Chips', 'Soda', 'Peanut Butter']",Winter,Student
+819,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Trash Bags', 'Vinegar', 'BBQ Sauce']",Fall,Middle-Aged
+820,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Shampoo']",Winter,Homemaker
+821,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Fall,Middle-Aged
+822,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Mop']",Spring,Middle-Aged
+823,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Soda']",Winter,Senior Citizen
+824,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Winter,Senior Citizen
+825,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Mustard']",Fall,Retiree
+826,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Lawn Mower']",Spring,Teenager
+827,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Fall,Senior Citizen
+828,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Power Strips']",Fall,Teenager
+829,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice']",Summer,Homemaker
+830,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Tissues']",Fall,Senior Citizen
+831,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Ketchup', 'Mustard']",Fall,Senior Citizen
+832,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Butter', 'Light Bulbs']",Winter,Young Adult
+833,"['Pasta', 'Tomatoes', 'Cheese']",Spring,Middle-Aged
+834,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Laundry Detergent']",Winter,Middle-Aged
+835,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Summer,Teenager
+836,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Winter,Young Adult
+837,"['Coffee', 'Milk', 'Bread']",Spring,Young Adult
+838,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Laundry Detergent']",Winter,Young Adult
+839,"['Rice', 'Chicken', 'Spinach', 'Olive Oil']",Summer,Senior Citizen
+840,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Lawn Mower']",Summer,Student
+841,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Orange', 'Plant Fertilizer', 'Air Freshener']",Fall,Professional
+842,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Cheese']",Spring,Professional
+843,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal', 'Eggs', 'Dishware']",Spring,Middle-Aged
+844,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Trash Bags']",Winter,Middle-Aged
+845,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Tea', 'Rice', 'Orange']",Fall,Student
+846,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Light Bulbs', 'Rice', 'Lawn Mower']",Fall,Homemaker
+847,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Fall,Young Adult
+848,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Pickles', 'Jam', 'Banana']",Spring,Young Adult
+849,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Fall,Retiree
+850,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Spring,Young Adult
+851,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Cleaning Rags']",Summer,Teenager
+852,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Mustard', 'Lawn Mower']",Fall,Homemaker
+853,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Chicken', 'Spinach']",Winter,Teenager
+854,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Bath Towels']",Fall,Young Adult
+855,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Banana', 'Coffee', 'Tissues']",Fall,Homemaker
+856,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Fall,Student
+857,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Winter,Teenager
+858,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Extension Cords', 'Cereal Bars']",Fall,Young Adult
+859,"['Beef', 'Potatoes', 'Carrots']",Spring,Senior Citizen
+860,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Summer,Student
+861,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Orange', 'Onions']",Spring,Homemaker
+862,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Power Strips', 'Beef']",Spring,Professional
+863,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Spring,Young Adult
+864,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Winter,Middle-Aged
+865,"['Coffee', 'Milk', 'Bread']",Winter,Senior Citizen
+866,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Summer,Teenager
+867,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Ketchup', 'Vacuum Cleaner', 'Feminine Hygiene Products']",Winter,Professional
+868,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Mayonnaise', 'Vacuum Cleaner', 'Ice Cream']",Fall,Professional
+869,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Fall,Teenager
+870,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Summer,Middle-Aged
+871,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Lawn Mower']",Winter,Senior Citizen
+872,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Spring,Senior Citizen
+873,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags']",Fall,Senior Citizen
+874,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Razors']",Fall,Professional
+875,"['Pasta', 'Tomatoes', 'Cheese']",Winter,Retiree
+876,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Ice Cream', 'Deodorant', 'Sponges']",Winter,Retiree
+877,"['Shampoo', 'Soap', 'Deodorant']",Summer,Teenager
+878,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Dishware']",Fall,Teenager
+879,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Spring,Senior Citizen
+880,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Dustpan', 'Toilet Paper']",Summer,Retiree
+881,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Orange']",Summer,Teenager
+882,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Trash Bags']",Spring,Retiree
+883,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Banana', 'Pasta']",Spring,Student
+884,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Toilet Paper']",Summer,Professional
+885,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Chicken']",Summer,Professional
+886,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Dish Soap', 'Soap']",Winter,Middle-Aged
+887,"['Chicken', 'Tomatoes', 'Onions']",Summer,Middle-Aged
+888,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Winter,Young Adult
+889,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Spring,Young Adult
+890,"['Chicken', 'Tomatoes', 'Onions']",Spring,Young Adult
+891,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels']",Winter,Teenager
+892,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Mustard', 'Tuna']",Fall,Teenager
+893,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Pasta', 'Vacuum Cleaner']",Spring,Young Adult
+894,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Vacuum Cleaner']",Spring,Retiree
+895,"['Apple', 'Banana', 'Orange']",Fall,Retiree
+896,"['Rice', 'Chicken', 'Spinach', 'Olive Oil']",Spring,Young Adult
+897,"['Salmon', 'Tomatoes', 'Olive Oil']",Fall,Student
+898,"['Apple', 'Banana', 'Orange']",Spring,Homemaker
+899,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Cereal']",Spring,Professional
+900,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Cleaning Spray']",Fall,Senior Citizen
+901,"['Apple', 'Banana', 'Orange', 'Yogurt']",Spring,Retiree
+902,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Ketchup']",Winter,Homemaker
+903,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans']",Winter,Middle-Aged
+904,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Summer,Homemaker
+905,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Spring,Teenager
+906,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Soap', 'BBQ Sauce']",Summer,Young Adult
+907,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Butter', 'Baby Wipes']",Winter,Retiree
+908,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Paper Towels', 'Pickles', 'Banana']",Summer,Retiree
+909,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Light Bulbs', 'Extension Cords']",Spring,Senior Citizen
+910,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Trash Bags']",Spring,Senior Citizen
+911,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs']",Spring,Homemaker
+912,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Spring,Homemaker
+913,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Cereal', 'Toilet Paper', 'Lawn Mower']",Spring,Teenager
+914,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda']",Winter,Homemaker
+915,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Shower Gel']",Fall,Homemaker
+916,"['Coffee', 'Milk', 'Bread', 'Eggs']",Spring,Middle-Aged
+917,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Mop']",Fall,Homemaker
+918,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Fall,Young Adult
+919,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Garden Hose']",Summer,Young Adult
+920,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Dishware', 'Chicken']",Winter,Retiree
+921,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam']",Winter,Student
+922,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Winter,Teenager
+923,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Trash Bags']",Fall,Teenager
+924,"['Chips', 'Soda', 'Peanut Butter']",Spring,Senior Citizen
+925,"['Light Bulbs', 'Extension Cords', 'Power Strips']",Summer,Student
+926,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil']",Spring,Student
+927,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Toothbrush']",Winter,Homemaker
+928,"['Coffee', 'Milk', 'Bread', 'Eggs']",Fall,Senior Citizen
+929,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Canned Soup', 'Sponges', 'Extension Cords']",Winter,Teenager
+930,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Summer,Teenager
+931,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Winter,Young Adult
+932,"['Chips', 'Soda', 'Peanut Butter', 'Bread']",Summer,Young Adult
+933,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Summer,Teenager
+934,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Pancake Mix', 'Mustard', 'Garden Hose']",Spring,Middle-Aged
+935,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Shaving Cream', 'Tissues']",Summer,Student
+936,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Hand Sanitizer']",Summer,Teenager
+937,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Bread', 'Apple']",Fall,Student
+938,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Lawn Mower', 'Tuna', 'Plant Fertilizer']",Winter,Middle-Aged
+939,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Summer,Professional
+940,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Hand Sanitizer']",Summer,Teenager
+941,"['Beef', 'Potatoes', 'Carrots']",Summer,Retiree
+942,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Ketchup', 'Carrots']",Winter,Professional
+943,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt', 'Cereal Bars', 'Sponges']",Spring,Middle-Aged
+944,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Shaving Cream']",Fall,Homemaker
+945,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam', 'Toothbrush', 'Water']",Spring,Retiree
+946,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Diapers', 'Coffee', 'Cereal']",Winter,Senior Citizen
+947,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Fall,Teenager
+948,"['Pasta', 'Tomatoes', 'Cheese']",Spring,Senior Citizen
+949,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Diapers', 'Pasta']",Summer,Retiree
+950,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Fall,Teenager
+951,"['Baby Wipes', 'Diapers', 'Milk', 'Eggs', 'Yogurt']",Fall,Teenager
+952,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Diapers', 'Sponges']",Summer,Homemaker
+953,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Cleaning Rags', 'Milk', 'Power Strips']",Fall,Teenager
+954,"['Chips', 'Soda', 'Peanut Butter', 'Bread', 'Cereal Bars', 'Syrup', 'Trash Bags']",Spring,Student
+955,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Winter,Young Adult
+956,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce']",Winter,Middle-Aged
+957,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese', 'Tea', 'Trash Cans']",Summer,Young Adult
+958,"['Tea', 'Honey', 'Bread', 'Butter']",Fall,Middle-Aged
+959,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard', 'Peanut Butter', 'Razors']",Fall,Young Adult
+960,"['Milk', 'Bread', 'Eggs', 'Butter', 'Cheese']",Winter,Senior Citizen
+961,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Summer,Retiree
+962,"['Tea', 'Honey', 'Bread', 'Butter', 'Jam', 'Diapers']",Spring,Professional
+963,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil', 'Mustard']",Fall,Middle-Aged
+964,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Power Strips', 'Dustpan', 'Pasta']",Fall,Homemaker
+965,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Summer,Retiree
+966,"['Coffee', 'Milk', 'Bread']",Winter,Professional
+967,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Air Freshener']",Spring,Retiree
+968,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Mop']",Spring,Teenager
+969,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Potatoes', 'Milk', 'Soda']",Spring,Professional
+970,"['Tea', 'Honey', 'Bread', 'Butter']",Summer,Young Adult
+971,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'Onions', 'Butter', 'Tuna']",Fall,Middle-Aged
+972,"['Beef', 'Potatoes', 'Carrots', 'Onions']",Spring,Professional
+973,"['Pasta', 'Tomatoes', 'Cheese', 'Olive Oil']",Summer,Student
+974,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel']",Winter,Middle-Aged
+975,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener']",Fall,Senior Citizen
+976,"['Dish Soap', 'Laundry Detergent', 'Trash Bags', 'Sponges', 'Paper Towels', 'Mop']",Spring,Middle-Aged
+977,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Fall,Homemaker
+978,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta']",Winter,Student
+979,"['Salmon', 'Tomatoes', 'Olive Oil', 'Rice', 'BBQ Sauce', 'Ironing Board']",Summer,Professional
+980,"['Light Bulbs', 'Extension Cords', 'Power Strips', 'Trash Cans', 'Bath Towels', 'Shaving Cream', 'Pasta', 'Banana']",Spring,Senior Citizen
+981,"['Rice', 'Chicken', 'Spinach', 'Olive Oil']",Winter,Senior Citizen
+982,"['Toilet Paper', 'Tissues', 'Cleaning Spray']",Fall,Retiree
+983,"['Beef', 'Potatoes', 'Carrots']",Summer,Senior Citizen
+984,"['Toilet Paper', 'Tissues', 'Cleaning Spray', 'Air Freshener', 'Trash Bags', 'Pickles', 'Light Bulbs', 'Extension Cords']",Winter,Middle-Aged
+985,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Sponges']",Spring,Professional
+986,"['Coffee', 'Milk', 'Bread']",Spring,Professional
+987,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Pasta']",Fall,Young Adult
+988,"['Coffee', 'Milk', 'Bread', 'Eggs', 'Jam']",Winter,Teenager
+989,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Fall,Homemaker
+990,"['Tea', 'Honey', 'Bread']",Winter,Teenager
+991,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Cleaning Spray', 'Toilet Paper']",Fall,Young Adult
+992,"['Rice', 'Chicken', 'Spinach']",Winter,Teenager
+993,"['Rice', 'Chicken', 'Spinach', 'Olive Oil', 'Soda', 'Broom']",Fall,Teenager
+994,"['Chips', 'Soda', 'Peanut Butter']",Spring,Homemaker
+995,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush', 'Light Bulbs', 'Onions']",Fall,Senior Citizen
+996,"['Chicken', 'Tomatoes', 'Onions', 'Olive Oil', 'Pasta', 'Toothbrush', 'Deodorant', 'Baby Wipes']",Summer,Retiree
+997,"['Apple', 'Banana', 'Orange', 'Yogurt', 'Cereal']",Spring,Middle-Aged
+998,"['Shampoo', 'Soap', 'Deodorant', 'Shower Gel', 'Toothbrush']",Spring,Teenager
+999,"['Salmon', 'Tomatoes', 'Olive Oil']",Winter,Homemaker
+1000,"['Beef', 'Potatoes', 'Carrots', 'Onions', 'BBQ Sauce', 'Lawn Mower']",Spring,Retiree

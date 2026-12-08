@@ -1,0 +1,81 @@
+product,count,aisle,pct_transactions
+Ice Cream,36485,Dairy & Eggs,3.6669
+Soap,36438,Personal Care,3.6622
+Orange,36342,Produce,3.6525
+Jam,36336,Condiments & Sauces,3.6519
+Soda,36324,Beverages,3.6507
+Cleaning Rags,36279,Household Cleaning,3.6462
+Deodorant,36278,Personal Care,3.6461
+Air Freshener,36266,Household Cleaning,3.6449
+Banana,36224,Produce,3.6407
+Peanut Butter,36219,Condiments & Sauces,3.6402
+Baby Wipes,36196,Baby & Kids,3.6379
+Laundry Detergent,36186,Household Cleaning,3.6369
+Cleaning Spray,36185,Household Cleaning,3.6368
+Plant Fertilizer,36171,Home & Garden,3.6353
+Carrots,36162,Produce,3.6344
+Yogurt,36155,Dairy & Eggs,3.6337
+Chips,36152,Snacks & Packaged,3.6334
+Beef,36141,Meat & Seafood,3.6323
+Mustard,36140,Condiments & Sauces,3.6322
+Ironing Board,36140,Home & Garden,3.6322
+Milk,36133,Dairy & Eggs,3.6315
+Honey,36127,Condiments & Sauces,3.6309
+Bath Towels,36126,Home & Garden,3.6308
+Shampoo,36119,Personal Care,3.6301
+Pasta,36107,Bakery & Grains,3.6289
+Shaving Cream,36090,Personal Care,3.6272
+Sponges,36081,Household Cleaning,3.6263
+Trash Cans,36070,Home & Garden,3.6252
+Extension Cords,36068,Electronics & Hardware,3.625
+Light Bulbs,36064,Electronics & Hardware,3.6246
+Olive Oil,36064,Condiments & Sauces,3.6246
+Eggs,36064,Dairy & Eggs,3.6246
+Insect Repellent,36047,Outdoor & Seasonal,3.6229
+BBQ Sauce,36046,Condiments & Sauces,3.6228
+Coffee,36038,Beverages,3.622
+Garden Hose,36035,Home & Garden,3.6217
+Rice,36035,Bakery & Grains,3.6217
+Feminine Hygiene Products,36030,Personal Care,3.6212
+Potatoes,36026,Produce,3.6208
+Tomatoes,36022,Produce,3.6204
+Lawn Mower,36012,Home & Garden,3.6194
+Pancake Mix,36007,Bakery & Grains,3.6189
+Salmon,35999,Meat & Seafood,3.6181
+Hair Gel,35993,Personal Care,3.6175
+Onions,35984,Produce,3.6166
+Cheese,35975,Dairy & Eggs,3.6156
+Vacuum Cleaner,35973,Electronics & Hardware,3.6154
+Cereal Bars,35964,Bakery & Grains,3.6145
+Mop,35952,Household Cleaning,3.6133
+Tuna,35950,Meat & Seafood,3.6131
+Diapers,35947,Baby & Kids,3.6128
+Pickles,35944,Condiments & Sauces,3.6125
+Dish Soap,35936,Household Cleaning,3.6117
+Toothbrush,35916,Personal Care,3.6097
+Dishware,35905,Home & Garden,3.6086
+Razors,35879,Personal Care,3.606
+Ketchup,35872,Condiments & Sauces,3.6053
+Hand Sanitizer,35846,Health & Pharmacy,3.6027
+Mayonnaise,35842,Condiments & Sauces,3.6023
+Butter,35840,Dairy & Eggs,3.6021
+Shower Gel,35840,Personal Care,3.6021
+Tea,35832,Beverages,3.6013
+Shrimp,35824,Meat & Seafood,3.6005
+Syrup,35819,Condiments & Sauces,3.6
+Vinegar,35817,Condiments & Sauces,3.5998
+Broom,35777,Household Cleaning,3.5957
+Paper Towels,35768,Household Cleaning,3.5948
+Iron,35766,Electronics & Hardware,3.5946
+Power Strips,35764,Electronics & Hardware,3.5944
+Bread,35758,Bakery & Grains,3.5938
+Tissues,35753,Household Cleaning,3.5933
+Apple,35748,Produce,3.5928
+Spinach,35742,Produce,3.5922
+Cereal,35740,Bakery & Grains,3.592
+Toilet Paper,35711,Household Cleaning,3.5891
+Dustpan,35701,Household Cleaning,3.5881
+Water,35665,Beverages,3.5845
+Chicken,35660,Meat & Seafood,3.584
+Canned Soup,35645,Snacks & Packaged,3.5825
+Trash Bags,35594,Household Cleaning,3.5774

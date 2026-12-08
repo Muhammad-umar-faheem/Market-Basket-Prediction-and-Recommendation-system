@@ -1,0 +1,34 @@
+aisle,complementary_aisle
+Produce,Dairy & Eggs
+Produce,Condiments & Sauces
+Produce,Meat & Seafood
+Dairy & Eggs,Bakery & Grains
+Dairy & Eggs,Produce
+Dairy & Eggs,Beverages
+Meat & Seafood,Condiments & Sauces
+Meat & Seafood,Produce
+Meat & Seafood,Bakery & Grains
+Bakery & Grains,Dairy & Eggs
+Bakery & Grains,Condiments & Sauces
+Bakery & Grains,Beverages
+Condiments & Sauces,Meat & Seafood
+Condiments & Sauces,Produce
+Condiments & Sauces,Bakery & Grains
+Beverages,Snacks & Packaged
+Beverages,Bakery & Grains
+Snacks & Packaged,Beverages
+Snacks & Packaged,Condiments & Sauces
+Personal Care,Health & Pharmacy
+Personal Care,Household Cleaning
+Household Cleaning,Home & Garden
+Household Cleaning,Personal Care
+Home & Garden,Electronics & Hardware
+Home & Garden,Household Cleaning
+Electronics & Hardware,Home & Garden
+Electronics & Hardware,Household Cleaning
+Health & Pharmacy,Personal Care
+Health & Pharmacy,Baby & Kids
+Baby & Kids,Health & Pharmacy
+Baby & Kids,Personal Care
+Outdoor & Seasonal,Home & Garden
+Outdoor & Seasonal,Electronics & Hardware
